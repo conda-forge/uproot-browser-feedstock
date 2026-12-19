@@ -1,5 +1,5 @@
 context:
-  version: "0.11.0"
+  version: "0.12.0"
   python_min: '3.10'
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/u/uproot-browser/uproot_browser-${{ version }}.tar.gz
-  sha256: ed999b7001883977ceabc859243136ead94949b3d3e03affcd457b3c3ef14d4a
+  sha256: 580205f84e29cfe8276385d0e43b5d23ed25e14cfa943b41bdf8fa8a5d64b8d2
 
 build:
   number: 0
